@@ -7,9 +7,7 @@
 <h1>Samiksha Agarwal</h1>
 <h2>Backend and Systems Programming</h2>
 
-<p>
-<a href="https://github.com/doraglinderzaldzosh">GitHub</a>
-</p>
+<p><a href="https://github.com/DoraGlinderzaldosh">GitHub</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/183134603?u=8680ec7e3f29807e168ba6f9386827572d5e5fbc&v=4" width="180" alt="GitHub avatar" />
@@ -24,15 +22,15 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=doraglinderzaldzosh%2FSwitchPay%2Cdoraglinderzaldzosh%2FHemoCycle%2Cdoraglinderzaldzosh%2FSantulan%2Cdoraglinderzaldzosh%2FRootmap&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=doraglinderzaldzosh%2FSwitchPay%2Cdoraglinderzaldzosh%2FHemoCycle%2Cdoraglinderzaldzosh%2FSantulan%2Cdoraglinderzaldzosh%2FRootmap&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=DoraGlinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=DoraGlinderzaldosh%2FSwitchPay%2CDoraGlinderzaldosh%2FHemoCycle%2CDoraGlinderzaldosh%2FSantulan%2CDoraGlinderzaldosh%2FRootmap&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=DoraGlinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=DoraGlinderzaldosh%2FSwitchPay%2CDoraGlinderzaldosh%2FHemoCycle%2CDoraGlinderzaldosh%2FSantulan%2CDoraGlinderzaldosh%2FRootmap&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/DoraGlinderzaldzosh/SwitchPay">SwitchPay</a></h3>
+<h3><a href="https://github.com/DoraGlinderzaldosh/SwitchPay">SwitchPay</a></h3>
 <p>A high-performance payment switch connecting banks, handling transaction routing and authorization using C++ and network programming.</p>
 <p><sub>C++ · ⭐ 0</sub></p>
-<p><a href="https://github.com/DoraGlinderzaldzosh/SwitchPay">Read the repository →</a></p>
+<p><a href="https://github.com/DoraGlinderzaldosh/SwitchPay">Read the repository →</a></p>
 </td>
 </tr>
 </table>
@@ -45,12 +43,12 @@
 <p><sub>Dart · ⭐ 0</sub></p>
 </td>
 <td width="33%" valign="top">
-<h3><a href="https://github.com/DoraGlinderzaldzosh/Santulan">Santulan</a></h3>
+<h3><a href="https://github.com/DoraGlinderzaldosh/Santulan">Santulan</a></h3>
 <p>A supportive digital wellness app designed to help monitor, guide, and empower individuals recovering from drug addiction.</p>
 <p><sub>JavaScript · ⭐ 0 · 🍴 1</sub></p>
 </td>
 <td width="33%" valign="top">
-<h3><a href="https://github.com/DoraGlinderzaldzosh/Rootmap">Rootmap</a></h3>
+<h3><a href="https://github.com/DoraGlinderzaldosh/Rootmap">Rootmap</a></h3>
 <p>A selected public project.</p>
 <p><sub>Python · ⭐ 0</sub></p>
 </td>
@@ -61,8 +59,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=DoraGlinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=DoraGlinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Technology stack" />
 </picture>
 </p>
 
@@ -80,8 +78,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=DoraGlinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=DoraGlinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Contribution activity" />
 </picture>
 </p>
 
@@ -92,7 +90,7 @@
 &nbsp; · &nbsp;
 <a href="mailto:agarwalsamiksha88@gmail.com">Email</a>
 &nbsp; · &nbsp;
-<a href="https://github.com/DoraGlinderzaldzosh">GitHub</a>
+<a href="https://github.com/DoraGlinderzaldosh">GitHub</a>
 </p>
 
 <hr />
