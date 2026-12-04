@@ -16,13 +16,6 @@
 </table>
 </div>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Doramarothy GitHub proof metrics" />
-</picture>
-</p>
-
 <h2>Selected work</h2>
 
 <table width="100%">
