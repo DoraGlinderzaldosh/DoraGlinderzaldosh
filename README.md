@@ -49,7 +49,7 @@
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/DoraGlinderzaldosh/Rootmap">Rootmap</a></h3>
-<p>A selected public project.</p>
+<p>A citation graph exploration tool that traverses academic paper networks. It pulls data from the Semantic Scholar API, uses an LLM-guided best-first search to decide which papers to expand, stores embeddings in Qdrant, summarizes papers, and renders the graph in a Cytoscape.js frontend served by FastAPI.</p>
 <p><sub>Python · ⭐ 0</sub></p>
 </td>
 </tr>
