@@ -7,10 +7,12 @@
 <h1>Samiksha Agarwal</h1>
 <h2>Backend and Systems Programming</h2>
 
-<p><a href="https://github.com/doraglinderzaldosh">GitHub</a></p>
+<p>
+<a href="https://github.com/doraglinderzaldzosh">GitHub</a>
+</p>
 </td>
 <td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/183134603?u=8680ec7e3f29807e168ba6f9386827572d5e5fbc&amp;v=4" width="180" alt="Doramarothy GitHub avatar" />
+<img src="https://avatars.githubusercontent.com/u/183134603?u=8680ec7e3f29807e168ba6f9386827572d5e5fbc&v=4" width="180" alt="GitHub avatar" />
 </td>
 </tr>
 </table>
@@ -22,24 +24,36 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=doraglinderzaldosh%2FSantulan%2Cdoraglinderzaldosh%2FHemoCycle%2Cdoraglinderzaldosh%2FSwitchPay%2Cdoraglinderzaldosh%2FRootmap&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=doraglinderzaldosh%2FSantulan%2Cdoraglinderzaldosh%2FHemoCycle%2Cdoraglinderzaldosh%2FSwitchPay%2Cdoraglinderzaldosh%2FRootmap&v=recruiter-projects-1&mode=dark" width="100%" alt="Doramarothy selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=doraglinderzaldzosh%2FSwitchPay%2Cdoraglinderzaldzosh%2FHemoCycle%2Cdoraglinderzaldzosh%2FSantulan%2Cdoraglinderzaldzosh%2FRootmap&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&repos=doraglinderzaldzosh%2FSwitchPay%2Cdoraglinderzaldzosh%2FHemoCycle%2Cdoraglinderzaldzosh%2FSantulan%2Cdoraglinderzaldzosh%2FRootmap&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/DoraGlinderzaldosh/Santulan">Santulan</a></h3>
-<p>Santulan is a supportive digital wellness app designed to help monitor, guide, and empower individuals recovering from drug addiction. Built with comp</p>
-<p><sub>JavaScript · ⭐ 0 · 🍴 1</sub></p>
-<p><a href="https://github.com/DoraGlinderzaldosh/Santulan">Read the repository →</a></p>
+<h3><a href="https://github.com/DoraGlinderzaldzosh/SwitchPay">SwitchPay</a></h3>
+<p>A high-performance payment switch connecting banks, handling transaction routing and authorization using C++ and network programming.</p>
+<p><sub>C++ · ⭐ 0</sub></p>
+<p><a href="https://github.com/DoraGlinderzaldzosh/SwitchPay">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Y4shu/HemoCycle">HemoCycle</a></h3><p>A selected public project.</p><p><sub>Dart · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/DoraGlinderzaldosh/SwitchPay">SwitchPay</a></h3><p>A Switch for banks</p><p><sub>C++ · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/DoraGlinderzaldosh/Rootmap">Rootmap</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Y4shu/HemoCycle">HemoCycle</a></h3>
+<p>A selected public project.</p>
+<p><sub>Dart · ⭐ 0</sub></p>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/DoraGlinderzaldzosh/Santulan">Santulan</a></h3>
+<p>A supportive digital wellness app designed to help monitor, guide, and empower individuals recovering from drug addiction.</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 1</sub></p>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/DoraGlinderzaldzosh/Rootmap">Rootmap</a></h3>
+<p>A selected public project.</p>
+<p><sub>Python · ⭐ 0</sub></p>
+</td>
 </tr>
 </table>
 
@@ -47,8 +61,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Doramarothy technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Technology stack" />
 </picture>
 </p>
 
@@ -66,9 +80,19 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=doraglinderzaldosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Doramarothy contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=doraglinderzaldzosh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183134603%3Fu%3D8680ec7e3f29807e168ba6f9386827572d5e5fbc%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Contribution activity" />
 </picture>
+</p>
+
+<hr />
+
+<p align="center">
+<a href="https://www.linkedin.com/in/samiksha-agarwal-910a8a319/">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="mailto:agarwalsamiksha88@gmail.com">Email</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/DoraGlinderzaldzosh">GitHub</a>
 </p>
 
 <hr />
